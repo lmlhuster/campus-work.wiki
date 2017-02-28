@@ -118,8 +118,8 @@
 
 17.雕塑陶艺
 
-![雕塑陶艺](https://github.com/lmlhuster/campus-work/blob/master/42.%E9%9B%95%E5%A1%91%E9%99%B6%E8%89%BA.PNG, "雕塑陶艺")
+![雕塑陶艺](https://github.com/lmlhuster/campus-work/blob/master/42.%E9%9B%95%E5%A1%91%E9%99%B6%E8%89%BA.PNG "雕塑陶艺")
 
 18.尾页
 
-![尾页](https://github.com/lmlhuster/campus-work/blob/master/43.%E5%B0%BE%E9%A1%B5.PNG, "尾页")
+![尾页](https://github.com/lmlhuster/campus-work/blob/master/43.%E5%B0%BE%E9%A1%B5.PNG "尾页")
