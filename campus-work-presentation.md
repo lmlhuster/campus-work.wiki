@@ -89,3 +89,37 @@
 ![下肢康复仪器](https://github.com/lmlhuster/campus-work/blob/master/31.%E4%B8%8B%E8%82%A2%E5%BA%B7%E5%A4%8D%E4%BB%AA%E5%99%A8%EF%BC%882%EF%BC%89.PNG "下肢康复仪器")
 
 13.坦克激光切割机
+
+![坦克激光切割机](https://github.com/lmlhuster/campus-work/blob/master/32.%E5%9D%A6%E5%85%8B%E6%BF%80%E5%85%89%E5%88%87%E5%89%B2%E6%9C%BA%EF%BC%881%EF%BC%89.PNG "坦克激光切割机")
+
+![坦克激光切割机](https://github.com/lmlhuster/campus-work/blob/master/33.%E5%9D%A6%E5%85%8B%E6%BF%80%E5%85%89%E5%88%87%E5%89%B2%E6%9C%BA%EF%BC%882%EF%BC%89.PNG "坦克激光切割机")
+
+![坦克激光切割机](https://github.com/lmlhuster/campus-work/blob/master/34.%E5%9D%A6%E5%85%8B%E6%BF%80%E5%85%89%E5%88%87%E5%89%B2%E6%9C%BA%EF%BC%883%EF%BC%89.PNG "坦克激光切割机")
+
+![坦克激光切割机](https://github.com/lmlhuster/campus-work/blob/master/35.%E5%9D%A6%E5%85%8B%E6%BF%80%E5%85%89%E5%88%87%E5%89%B2%E6%9C%BA%EF%BC%884%EF%BC%89.PNG "坦克激光切割机")
+
+14.植物气象球
+
+![植物气象球](https://github.com/lmlhuster/campus-work/blob/master/36.%E6%A4%8D%E7%89%A9%E6%B0%94%E8%B1%A1%E7%90%83%EF%BC%881%EF%BC%89.PNG "植物气象球")
+
+![植物气象球](https://github.com/lmlhuster/campus-work/blob/master/37.%E6%A4%8D%E7%89%A9%E6%B0%94%E8%B1%A1%E7%90%83%EF%BC%882%EF%BC%89.PNG "植物气象球")
+
+![植物气象球](https://github.com/lmlhuster/campus-work/blob/master/38.%E6%A4%8D%E7%89%A9%E6%B0%94%E8%B1%A1%E7%90%83%EF%BC%883%EF%BC%89.PNG "植物气象球")
+
+![植物气象球](https://github.com/lmlhuster/campus-work/blob/master/39.%E6%A4%8D%E7%89%A9%E6%B0%94%E8%B1%A1%E7%90%83%EF%BC%884%EF%BC%89.PNG "植物气象球")
+
+15.摄影作品
+
+![摄影作品](https://github.com/lmlhuster/campus-work/blob/master/40.%E6%91%84%E5%BD%B1%E4%BD%9C%E5%93%81.PNG "摄影作品")
+
+16.小建筑模型
+
+![小建筑模型](https://github.com/lmlhuster/campus-work/blob/master/41.%E5%B0%8F%E5%BB%BA%E7%AD%91%E6%A8%A1%E5%9E%8B.PNG "小建筑模型")
+
+17.雕塑陶艺
+
+![雕塑陶艺](https://github.com/lmlhuster/campus-work/blob/master/42.%E9%9B%95%E5%A1%91%E9%99%B6%E8%89%BA.PNG, "雕塑陶艺")
+
+18.尾页
+
+![尾页](https://github.com/lmlhuster/campus-work/blob/master/43.%E5%B0%BE%E9%A1%B5.PNG, "尾页")
